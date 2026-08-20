@@ -1,4 +1,4 @@
-const botao03 = document.querySelector('[id=" botao03"]');
+const botao03 = document.querySelector('[id="botao03"]');
 const paragrafo03 = document.getElementById("texto03");
 
 botao03.addEventListener("click", function () {
